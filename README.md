@@ -23,9 +23,8 @@ Software Engineer (**MTS-4**) at **Nutanix** with 8+ years of experience archite
 
 ### Selected Publications 📚
 
-- **Low-Cost Domain Adaptive Experience Based Localization for Autonomous Robots** — Utkarsh Kumar, Rahul Kala, G. C. Nandi · *ACM AIR ’23* (2023)
-- **Collision Avoiding Decentralized Sorting of Robotic Swarm** — Utkarsh Kumar, Adrish Banerjee, Rahul Kala · *Applied Intelligence, Springer* (2020)
-
+- Utkarsh Kumar, Rahul Kala, and G. C. Nandi. “Low-Cost Domain Adaptive Experience Based Localization for Autonomous Robots”. Proceedings of the 2023 6th International Conference on Advances in Robotics (AIR ’23), ACM, 2023.
+- Utkarsh Kumar, Adrish Banerjee, and Rahul Kala. “Collision Avoiding Decentralized Sorting of Robotic Swarm”. Applied Intelligence, 50, 1316–1326, 2020.
 ---
 
 ### Core Stack & Focus Areas
